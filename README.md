@@ -1,12 +1,6 @@
 # zcode 的小家 · 豪华版
 
-一栋能玩的单文件网页小屋：开机过场 → 标题画面 → 全屋探索。
+线上完整版：https://dazhaxie0.github.io/zcode-house/
+源码与开发记录：https://github.com/dazhaxie0/zcode-s-house
 
-- 纯手搓：CSS + JS + WebAudio 现场合成音效，零外部依赖
-- 图标：Lucide v0.460（ISC License）+ 手绘 SVG 布景与插画
-- 玩法：逛房间收集星尘 → 兑换商城（猫咪室友 / 天气 / 主题）→ 解锁 7 张回忆 CG
-- 进度自动存在浏览器本地
-
-**在线体验**：https://dazhaxie0.github.io/zcode-house/
-
-本仓库只含导览页与它链接的 4 件可打开家当；完整小屋（含工具与藏书）在本地。
+本仓库是自动同步的线上快照（源码 45a3892）：主屋、十间房、右厢音乐塔、商城与两幕故事都在这里。
